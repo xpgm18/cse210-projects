@@ -56,7 +56,7 @@ public class ReflectingActivity : Activity
             number = randomGenerator.Next(1,8);
             Console.WriteLine($"{_questions[number - 1]}");
             _questions.RemoveAt(number - 1);
-            ShowSpinner(5);
+            ShowSpinner(25);
         }
 
         DisplayEndingMessage();
