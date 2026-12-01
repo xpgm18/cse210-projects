@@ -1,3 +1,8 @@
+//
+// Author: Geoffrey McIntyre
+// 
+// Week 6 Eternal Quest Project
+
 using System;
 
 class Program
