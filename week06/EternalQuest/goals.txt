@@ -1,0 +1,7 @@
+3200
+SimpleGoal:A very simple goal,Do the very simple goal,100,False
+EternalGoal:A simple eternal goal,Do the simple eternal goal,200
+ChecklistGoal:A simple check list goal,Do the simple check list goal,300,3000,0,3
+SimpleGoal:Simple goal,do simple goal,100,True
+EternalGoal:eternal goal,do eternal goal,200
+ChecklistGoal:checklist goal,do checklist goal,300,5,1000,5

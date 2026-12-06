@@ -1,0 +1,6 @@
+0
+ChecklistGoal:First simple goal,Do the first simple goal,50,False
+ChecklistGoal:Second simple goal,Do the second simple goal,100,False
+EternalGoal:First eternal goal,Do the first eternal goal,50
+EternalGoal:Second eternal goal,Do the second eternal goal,100
+ChecklistGoal:First checklist goal,second checklist goal,50,50,0,3
